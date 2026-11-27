@@ -144,9 +144,21 @@ This repo is the honest free tier. It genuinely works, and we want it to: a job 
 | CV ↔ story bank ↔ JD matching | manual, per session | automatic, across your whole pipeline |
 | Job pipeline tracking | a folder of files | tracker with per-vendor ATS rules |
 | Mock interviews | text chat | live voice, company-specific question banks |
+| Inside Claude and ChatGPT | Claude Code and the agents in Option D, with your fork open | connect your account: any Claude or ChatGPT chat reads and saves to your Career Memory |
 | Personality-aware coaching, human coaches | ❌ | ✅ |
 
 If the flat files start feeling like the bottleneck, that's the moment we built the product for: https://jobmentis.com/en/signup?ref=oss-readme
+
+### Already on JobMentis? Use it inside Claude or ChatGPT
+
+You can connect your JobMentis account to Claude or ChatGPT (it is a remote MCP server with an OAuth sign-in, at `https://jobmentis.com/api/mcp`). Then, in any chat:
+
+- the assistant reads your Career Memory before it writes, so it stops asking for your CV again;
+- what you tell it goes back into JobMentis: true facts about you, stories, applications, contacts, company research;
+- it shows the jobs JobMentis matched to you, read from employers' own careers boards, before searching the web;
+- a job's fit comes with the must-haves you do not meet yet. When you say you have one, it asks you to confirm it in your own words and keeps it.
+
+The steps for each assistant: https://jobmentis.com/en/mcp?ref=oss-mcp. The connector is separate from this repo: the skills here keep working on local files, and nothing in this repo sends anything to JobMentis.
 
 ## FAQ
 
