@@ -149,16 +149,24 @@ This repo is the honest free tier. It genuinely works, and we want it to: a job 
 
 If the flat files start feeling like the bottleneck, that's the moment we built the product for: https://jobmentis.com/en/signup?ref=oss-readme
 
-### Already on JobMentis? Use it inside Claude or ChatGPT
+### Already on JobMentis? Use JobMentis in Claude and ChatGPT
 
-You can connect your JobMentis account to Claude or ChatGPT (it is a remote MCP server with an OAuth sign-in, at `https://jobmentis.com/api/mcp`). Then, in any chat:
+Connect your JobMentis account once, and in any chat:
 
 - the assistant reads your Career Memory before it writes, so it stops asking for your CV again;
 - what you tell it goes back into JobMentis: true facts about you, stories, applications, contacts, company research;
 - it shows the jobs JobMentis matched to you, read from employers' own careers boards, before searching the web;
 - a job's fit comes with the must-haves you do not meet yet. When you say you have one, it asks you to confirm it in your own words and keeps it.
 
-The steps for each assistant: https://jobmentis.com/en/mcp?ref=oss-mcp. The connector is separate from this repo: the skills here keep working on local files, and nothing in this repo sends anything to JobMentis.
+Connect it:
+
+- **Claude Code**: `/plugin install jobmentis@open-career-skills`, then `/mcp` and sign in.
+- **Claude**: https://www.jobmentis.com/connect/claude?from=oss
+- **ChatGPT**: https://www.jobmentis.com/connect/chatgpt?from=oss
+
+Once it is connected, the skills here use it: they read your Career Memory first, and they save a CV, a story, a cover letter or a job to JobMentis only when you say yes. `/jobmentis-sync` sends your local story bank and tracker to JobMentis once, as a list you approve first. Your local files stay the record, and without the connection nothing in this repo sends anything to JobMentis.
+
+Technical note: the connection is a remote MCP server with an OAuth sign-in, at `https://www.jobmentis.com/api/mcp`; the `jobmentis` plugin in this marketplace only adds that server to Claude Code.
 
 ## FAQ
 

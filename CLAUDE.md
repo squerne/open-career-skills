@@ -49,6 +49,7 @@ Corollary (groundedness): every factual claim in a generated asset must trace to
 | Record a reply, interview, offer, rejection or silence; draft a follow-up or thank-you | `/outcome` (drafts to `output/outbox/`, never sent) |
 | Make letters, posts and follow-ups sound like the user | `/voice` (builds `profile/voice.md`, style only) |
 | Build/refresh the profile | `/setup` |
+| Send the local story bank and tracker to a connected JobMentis account, once | `/jobmentis-sync` (only with JobMentis connected; nothing is sent until the user approves the list) |
 
 In a plugin install every command carries the plugin prefix: `/career-skills:apply`, `/career-skills:setup`, and so on.
 

@@ -1,0 +1,13 @@
+{
+  "name": "jobmentis",
+  "displayName": "JobMentis",
+  "description": "Connects your JobMentis account to Claude Code: your Career Memory, CVs, stories, tracker and job matches, read before the assistant writes and saved back when you say so. Optional: the career-skills plugin works without it.",
+  "author": {
+    "name": "JobMentis",
+    "url": "https://jobmentis.com"
+  },
+  "homepage": "https://www.jobmentis.com/en/mcp?ref=oss-plugin",
+  "repository": "https://github.com/squerne/open-career-skills",
+  "license": "MIT",
+  "keywords": ["career", "job-search", "jobmentis"]
+}

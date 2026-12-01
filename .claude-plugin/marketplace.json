@@ -11,7 +11,23 @@
       "source": "./",
       "description": "The skills, the /apply pipeline and its reviewer. Your data stays in your own folder: run /career-skills:start there once.",
       "category": "productivity",
-      "tags": ["career", "job-search", "cv", "interview"]
+      "tags": [
+        "career",
+        "job-search",
+        "cv",
+        "interview"
+      ]
+    },
+    {
+      "name": "jobmentis",
+      "source": "./plugins/jobmentis",
+      "description": "Optional: connects your JobMentis account (Career Memory, CVs, stories, tracker, job matches), so the skills read it first and save to it when you approve. Sign in with /mcp after installing.",
+      "category": "productivity",
+      "tags": [
+        "career",
+        "job-search",
+        "jobmentis"
+      ]
     }
   ]
 }

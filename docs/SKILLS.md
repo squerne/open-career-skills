@@ -33,6 +33,7 @@ The contract for every surface in this workspace. Paths are relative to the repo
 | `/upskill [URL]` | Recurring-gap analysis and learning plan | - |
 | `/mine-evidence [repo paths]` | Achievement harvesting | `evidence-miner` + `star-story-extractor` |
 | `/detect-ats [company or URL]` | Identify the ATS and its CV rules | `ats-detective` |
+| `/jobmentis-sync [stories \| tracker]` | Only with JobMentis connected: send the local story bank and tracker to the account once, as a list you approve first. One way; local files stay the record | JobMentis tools (`save_new_story`, `add_jobs_to_tracker`) |
 
 ## Agents (`.claude/agents/`)
 
