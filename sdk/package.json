@@ -1,0 +1,16 @@
+{
+  "name": "jobmentis",
+  "version": "0.1.0",
+  "description": "Client and command line for the JobMentis API: salaries, job market figures, how employers hire, practice interview questions and job posting checks.",
+  "keywords": ["jobmentis", "salary", "salaries", "interview-questions", "job-market", "job-posting", "api-client", "cli"],
+  "homepage": "https://www.jobmentis.com/en/developers",
+  "repository": { "type": "git", "url": "git+https://github.com/squerne/open-career-skills.git", "directory": "sdk" },
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "bin": { "jobmentis": "cli.js" },
+  "files": ["cli.js", "index.d.ts", "index.js", "schemas.d.ts"],
+  "engines": { "node": ">=20" }
+}
